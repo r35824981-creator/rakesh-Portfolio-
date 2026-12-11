@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local environment & logs
+.env
+.env.*
+*.local
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.gemini/
+
+# Planning, specs, context kit & design references
+context/
+design-reference/
+CLAUDE.md
+photos/README.md
+photos/manifest.md
+photos/.gitkeep

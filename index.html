@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rakesh Rout — Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Rakesh Rout, a final-year B.Tech CSE student at GEC Autonomous College, Bhubaneswar, building web apps with PHP, Laravel, React, and Python."
+    />
+    <meta property="og:title" content="Rakesh Rout — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Projects, notes, and story from Rakesh Rout — building web apps with PHP, Laravel, React, and Python."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#08090D" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:ital,wght@0,300;0,500;0,600;0,800;1,800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var theme = 'dark';
+        try {
+          var saved = localStorage.getItem('rakesh-portfolio-theme');
+          if (saved === 'light' || saved === 'dark') {
+            theme = saved;
+          } else if (
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: light)').matches
+          ) {
+            theme = 'light';
+          }
+        } catch (e) {
+          theme = 'dark';
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
