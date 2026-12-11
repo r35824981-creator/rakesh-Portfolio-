@@ -14,14 +14,8 @@ I enjoy building web applications and exploring how backend systems, data, and c
 
 React · Vite · Tailwind CSS · JavaScript · Node.js · PHP · Laravel · MySQL · Python · Supabase
 
-## Run Locally
 
-```bash
-npm install
-npm run dev      # start local dev server
-npm run build    # build production bundle
-npm run preview  # preview production build
-```
+
 
 ## Connect
 

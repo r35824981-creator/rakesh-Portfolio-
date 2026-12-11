@@ -10,7 +10,7 @@
  * @property {string} objectPosition
  */
 
-const photoModules = import.meta.glob('../../photos/*.{webp,png}', {
+const photoModules = import.meta.glob('../../photos/*.{webp,png,jpg,jpeg}', {
   eager: true,
   import: 'default',
 });
@@ -43,6 +43,7 @@ const PHOTO_SLOTS = [
     section: 'hero',
     files: [
       '01-hero-portrait.webp',
+      '1.jpg',
       'Gemini_Generated_Image_rgaz47rgaz47rgaz (1).png',
     ],
     alt: 'Portrait of Rakesh Rout in a dark collared shirt against a dark studio backdrop with a subtle blue glow.',
@@ -56,6 +57,7 @@ const PHOTO_SLOTS = [
     section: 'about',
     files: [
       '02-about-portrait.webp',
+      '2.jpg',
       'Gemini_Generated_Image_vwiuy4vwiuy4vwiu.png',
     ],
     alt: 'Portrait of Rakesh Rout wearing a dark blazer and shirt in a softly lit workspace.',
@@ -69,6 +71,7 @@ const PHOTO_SLOTS = [
     section: 'story-4',
     files: [
       '03-desk.webp',
+      '4.jpg',
       'Gemini_Generated_Image_rgaz47rgaz47rgaz (2).png',
     ],
     alt: 'Rakesh Rout seated at his desk with two monitors showing code editors behind him.',
@@ -82,6 +85,7 @@ const PHOTO_SLOTS = [
     section: 'beyond',
     files: [
       '04-powerlifting.webp',
+      '3.jpg',
       'Gemini_Generated_Image_rgaz47rgaz47rgaz.png',
     ],
     alt: 'Rakesh Rout speaking at a podium under blue stage lighting.',
